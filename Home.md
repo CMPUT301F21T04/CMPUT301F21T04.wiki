@@ -5,7 +5,6 @@ Greetings from Team 04 CMPUT301F21T04! Welcome to Habitize's wiki page.
 | ------------- | ------------- |
 | Shanemel Asuncion  | shanemel  |
 | Rachel Pawliuk     | rjpawliu  |
-| Khalid Almahrezi   | almahrez  |
 | Rachel Rasoulpour  | rasoulpo  |
 | Khalid Almahrezi   | almahrez  |
 | Kamillah Hasham    | kamillah  |
