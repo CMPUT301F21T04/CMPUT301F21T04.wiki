@@ -1,10 +1,10 @@
 # Attendance
-[x] Khalid
-[x] Shane
-[x] Rachel P 
-[x] Stan 
-[x] Kamillah
-[x] Rachel R
+[x] Khalid<br/>
+[x] Shane<br/>
+[x] Rachel P<br/>
+[x] Stan<br/>
+[x] Kamillah<br/>
+[x] Rachel R<br/>
 
 # Notes
 - Met up to discuss how to divide the User Stories
